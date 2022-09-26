@@ -27,11 +27,11 @@ The businesses will be able to create a verified account and add new amenities t
 
 Businesses can use the analytical dashboard provided by our app to view the usage stats of their amenities. They can also read about any user feedback they get from the users on our app. They can elevate any outstanding issues they have through the help and support system of our app.
 
-## System
+## System :
 
 The system will perform automatic moderation of user reviews on the basis of a standard profanity stopword list. If a review gets flagged, it will be escalated to the admin for human intervention.
 
-## Database
+## Database :
 
 The database system will access, store, modify and provide all the relevant data needed for our application. It will enable our app to have crud operations for the different necessary accounts and content. It will help the administrators provide help and support services along with their moderation services.
 
