@@ -21,22 +21,19 @@ Administrators of our application will validate and authenticate the appropriate
 
 They will moderate flagged users and business to avoid any inappropriate behavior. They will have the ability to resolve any outstanding reviews flagged by users and they will also provide help and support.
 
-
-
 ## Business :
 
-The businesses will be able to create a verified account and add new amenities to our app. They can also advertise or promote newly added amenities on our app.  
+The businesses will be able to create a verified account and add new amenities to our app. They can also advertise or promote newly added amenities on our app. They will be able to check all their relevant details on their profile pages. 
 
-Businesses can view analytical data of the usage and likeability of the amenities on the app through the analytical dashboard. They can view the detail page of each amenity offered by them and read reviews if need be. There will be a tier based business model for the business user which will be detailed out in the consecutive documents 
-
-
+Businesses can use the analytical dashboard provided by our app to view the usage stats of their amenities. They can also read about any user feedback they get from the users on our app. They can elevate any outstanding issues they have through the help and support system of our app.
 
 ## System
 
-The job of the system is to perform automatic moderation of user reviews. It will be responsible for validating a review on the basis of a standard profanity stopword list. If a review gets flagged, it is escalated to the admin for human moderation intervention.
+The system will perform automatic moderation of user reviews on the basis of a standard profanity stopword list. If a review gets flagged, it will be escalated to the admin for human intervention.
 
-The system will also store the database of users and account details of the different types of user using the app.
+## Database
 
+The database system will access, store, modify and provide all the relevant data needed for our application. It will enable our app to have crud operations for the different necessary accounts and content. It will help the administrators provide help and support services along with their moderation services.
 
 
 # Epics
