@@ -55,7 +55,6 @@ The database system will access, store, modify and provide all the relevant data
 ## Profile Management - User & Business
 
 * As a user, I should be able to bookmark my favorite amenities.
-* As a user, I want to be able to create my account profile so that I can add my preferences.
 * As a user, I want to be able to edit/ update my account profile so that I can change my preferences.
 
 ## Search and Browse Amenities - User
